@@ -1,4 +1,4 @@
-sudo apt update
+sudo apt-get  update --fix-missing
 sudo apt install -y ca-certificates curl gnupg
 
 
